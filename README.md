@@ -1,6 +1,6 @@
 # API de Consulta ao Acervo da Biblioteca
 
-Projeto desenvolvido para a **4ª Atividade Avaliativa da disciplina de Arquitetura de Software **.
+Projeto desenvolvido para a **4ª Atividade Avaliativa da disciplina de Arquitetura de Software**.
 A aplicação consiste em uma API RESTful construída em **Python** com **FastAPI** e **Pydantic**, projetada para permitir a consulta pública do catálogo de uma biblioteca com separação clara de responsabilidades entre camadas.
 
 ---
@@ -25,7 +25,7 @@ O projeto adota uma arquitetura em camadas desacopladas:
 
 1. **Clonar o repositório:**
 ```bash
-git clone [suspicious link removed]
+git clone https://github.com/vanttellie/api-biblioteca-fastapi.git
 cd api-biblioteca-fastapi
 ```
 
