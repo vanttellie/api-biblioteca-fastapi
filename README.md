@@ -25,7 +25,7 @@ O projeto adota uma arquitetura em camadas desacopladas:
 
 1. **Clonar o repositório:**
 ```bash
-git clone https://github.com/vanttellie/api-biblioteca-fastapi.git
+git clone https://github.com/vanttellie/api-biblioteca-fastapi
 cd api-biblioteca-fastapi
 ```
 
